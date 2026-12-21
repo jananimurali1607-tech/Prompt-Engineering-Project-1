@@ -1,0 +1,98 @@
+{
+    "total_fields_compared": 15,
+    "matching_fields": 15,
+    "non_matching_fields": 0,
+    "exact_agreement_percentage": 100.0,
+    "email_comparisons": [
+        {
+            "email_id": 1,
+            "field_comparison": {
+                "customer_name": {
+                    "zero_shot": "Janani",
+                    "few_shot": "Janani",
+                    "exact_match": true
+                },
+                "order_number": {
+                    "zero_shot": "ORD12345",
+                    "few_shot": "ORD12345",
+                    "exact_match": true
+                },
+                "complaint_type": {
+                    "zero_shot": "delivery_delay",
+                    "few_shot": "delivery_delay",
+                    "exact_match": true
+                },
+                "severity_level": {
+                    "zero_shot": 2,
+                    "few_shot": 2,
+                    "exact_match": true
+                },
+                "contact_phone": {
+                    "zero_shot": "9876543210",
+                    "few_shot": "9876543210",
+                    "exact_match": true
+                }
+            }
+        },
+        {
+            "email_id": 2,
+            "field_comparison": {
+                "customer_name": {
+                    "zero_shot": "Yuva",
+                    "few_shot": "Yuva",
+                    "exact_match": true
+                },
+                "order_number": {
+                    "zero_shot": "ORD67890",
+                    "few_shot": "ORD67890",
+                    "exact_match": true
+                },
+                "complaint_type": {
+                    "zero_shot": "damaged_product",
+                    "few_shot": "damaged_product",
+                    "exact_match": true
+                },
+                "severity_level": {
+                    "zero_shot": 2,
+                    "few_shot": 2,
+                    "exact_match": true
+                },
+                "contact_phone": {
+                    "zero_shot": null,
+                    "few_shot": null,
+                    "exact_match": true
+                }
+            }
+        },
+        {
+            "email_id": 3,
+            "field_comparison": {
+                "customer_name": {
+                    "zero_shot": "Rahul Sharma",
+                    "few_shot": "Rahul Sharma",
+                    "exact_match": true
+                },
+                "order_number": {
+                    "zero_shot": "ORD45678",
+                    "few_shot": "ORD45678",
+                    "exact_match": true
+                },
+                "complaint_type": {
+                    "zero_shot": "duplicate_payment",
+                    "few_shot": "duplicate_payment",
+                    "exact_match": true
+                },
+                "severity_level": {
+                    "zero_shot": 3,
+                    "few_shot": 3,
+                    "exact_match": true
+                },
+                "contact_phone": {
+                    "zero_shot": null,
+                    "few_shot": null,
+                    "exact_match": true
+                }
+            }
+        }
+    ]
+}

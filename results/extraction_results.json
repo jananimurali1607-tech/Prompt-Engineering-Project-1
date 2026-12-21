@@ -1,0 +1,53 @@
+[
+    {
+        "email_id": 1,
+        "zero_shot": {
+            "customer_name": "Janani",
+            "order_number": "ORD12345",
+            "complaint_type": "delivery_delay",
+            "severity_level": 2,
+            "contact_phone": "9876543210"
+        },
+        "few_shot": {
+            "customer_name": "Janani",
+            "order_number": "ORD12345",
+            "complaint_type": "delivery_delay",
+            "severity_level": 2,
+            "contact_phone": "9876543210"
+        }
+    },
+    {
+        "email_id": 2,
+        "zero_shot": {
+            "customer_name": "Yuva",
+            "order_number": "ORD67890",
+            "complaint_type": "damaged_product",
+            "severity_level": 2,
+            "contact_phone": null
+        },
+        "few_shot": {
+            "customer_name": "Yuva",
+            "order_number": "ORD67890",
+            "complaint_type": "damaged_product",
+            "severity_level": 2,
+            "contact_phone": null
+        }
+    },
+    {
+        "email_id": 3,
+        "zero_shot": {
+            "customer_name": "Rahul Sharma",
+            "order_number": "ORD45678",
+            "complaint_type": "duplicate_payment",
+            "severity_level": 3,
+            "contact_phone": null
+        },
+        "few_shot": {
+            "customer_name": "Rahul Sharma",
+            "order_number": "ORD45678",
+            "complaint_type": "duplicate_payment",
+            "severity_level": 3,
+            "contact_phone": null
+        }
+    }
+]

@@ -1,0 +1,14 @@
+[
+    {
+        "email_id": 1,
+        "email_text": "Hello, my name is Janani. My order number is ORD12345. My package has not arrived even though the expected delivery date has passed. Please contact me at 9876543210."
+    },
+    {
+        "email_id": 2,
+        "email_text": "Hi support team, I am Yuva. My order ID is ORD67890. The product I received is damaged. I don't have a phone number to share. Please help me with a replacement."
+    },
+    {
+        "email_id": 3,
+        "email_text": "This is Rahul Sharma. I ordered a laptop with order number ORD45678. The payment was deducted twice. Please resolve this issue."
+    }
+]
